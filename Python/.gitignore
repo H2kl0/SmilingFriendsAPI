@@ -1,0 +1,25 @@
+# Archivo .env - No compartir públicamente
+.env
+
+# Entorno virtual de Python
+.venv/
+venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de IDE
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+#este es la base de datos la cual voy a estar cambiando (espero q se pueda)
+Database.md
+
